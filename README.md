@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
+| [0283-move-zeroes](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0322-coin-change) |
 | [0455-assign-cookies](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0485-max-consecutive-ones) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0633-sum-of-square-numbers) |
