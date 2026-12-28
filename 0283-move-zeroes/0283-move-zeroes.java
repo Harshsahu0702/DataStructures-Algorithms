@@ -1,8 +1,7 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-        int n = nums.length;
         int j = -1;
-        for (int i = 0; i < n; i++) 
+        for (int i = 0; i < nums.length; i++) 
         {
             if (nums[i] == 0) 
             {
@@ -11,7 +10,7 @@ class Solution {
             }
         }
         if (j == -1) return;
-        for (int i = j + 1; i < n; i++) {
+        for (int i = j + 1; i < nums.length; i++) {
             if (nums[i] != 0) {
                 int tmp = nums[i];
                 nums[i] = nums[j];
