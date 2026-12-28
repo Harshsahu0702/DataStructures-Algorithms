@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0633-sum-of-square-numbers) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 ## Recursion
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0322-coin-change) |
 | [0455-assign-cookies](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0455-assign-cookies) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0977-squares-of-a-sorted-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -78,10 +81,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0090-subsets-ii) |
+| [0268-missing-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0633-sum-of-square-numbers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -111,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
+| [0268-missing-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0904-fruit-into-baskets) |
