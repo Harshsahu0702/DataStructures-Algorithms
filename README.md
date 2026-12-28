@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0090-subsets-ii](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0189-rotate-array) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0455-assign-cookies) |
