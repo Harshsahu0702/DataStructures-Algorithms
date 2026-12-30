@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0633-sum-of-square-numbers) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0054-spiral-matrix) |
 | [0090-subsets-ii](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
@@ -160,5 +162,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Harshsahu0702/DataStructures-Algorithms/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
